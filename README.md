@@ -1,30 +1,32 @@
 # Student Management System (MERN)
 
+A full-stack CRUD application built using the MERN stack.
+
 ## Features
 - Add Student
 - Edit Student
 - Delete Student
-- View Student Details
-- Search Students
-- Gender field support
+- Search Student
+- Gender field added
+- Dashboard UI
 
 ## Tech Stack
-- React
+- React.js
 - Node.js
-- Express
+- Express.js
 - MongoDB
 
 ## Project Structure
 frontend → React UI  
 backend → Node + Express API
 
-## Run Project
+## Run Locally
 
-### Backend
-cd backend  
-npm install  
-node server.js
-
-### Frontend
-npm install  
+Frontend:
+npm install
 npm start
+
+Backend:
+cd backend
+npm install
+node server.js
