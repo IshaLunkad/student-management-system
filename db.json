@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": "3",
+      "name": "Divya Lakshmi",
+      "place": "Tamil Nadu",
+      "phone": "9923237341"
+    },
+    {
+      "id": "2",
+      "name": "Pranav Jadhav",
+      "place": "Shrirampur",
+      "phone": "7219293477"
+    },
+    {
+      "id": "8",
+      "name": "Riya Anjikar",
+      "place": "Pune",
+      "phone": "7218456734"
+    }
+  ]
+}
